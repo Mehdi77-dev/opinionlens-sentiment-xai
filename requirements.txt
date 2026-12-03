@@ -1,0 +1,27 @@
+# Core
+pandas
+numpy
+streamlit
+st-annotated-text
+
+# NLP & Deep Learning
+transformers
+torch
+sentence-transformers
+bertopic
+langdetect
+
+# Explainability & Stats
+shap
+scipy
+scikit-learn
+
+# Visualization
+plotly
+matplotlib
+seaborn
+
+# Utils
+tqdm
+joblib
+python-dotenv

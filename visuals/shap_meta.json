@@ -1,0 +1,32 @@
+[
+    {
+        "id": 0,
+        "text": "qualité très médiocre voilà à peine 5 mois que j utilise cette batterie. depuis quelques jours arrivé à 40 la charge descend rapidement. exemple à 40 sans aucune utilisation 1 heure plus tard 0 . de plus la batterie a gonflé et provoque une marque sur la dalle. batterie à la poubelle. message au ven",
+        "rating": 1,
+        "image": "visuals/shap_waterfall_0.png"
+    },
+    {
+        "id": 1,
+        "text": "déçue à ne surtout pas acheter !!!! 4 macarons étaient vides !!! le reste avait coulé dans la boîte !!! extrêmement déçue !!!!",
+        "rating": 1,
+        "image": "visuals/shap_waterfall_1.png"
+    },
+    {
+        "id": 2,
+        "text": "moyen les enfants adorent les cubes sont faciles à manipuler et très jolis. le point négatif est que certains cubes s empilent mal.. taille mal adaptée donc ils ne restent pas emboités...",
+        "rating": 3,
+        "image": "visuals/shap_waterfall_2.png"
+    },
+    {
+        "id": 3,
+        "text": "produit conforme ce fauteuil est facile à monter, il très agréable au niveau de l assisse et il est beau.",
+        "rating": 5,
+        "image": "visuals/shap_waterfall_3.png"
+    },
+    {
+        "id": 4,
+        "text": "pratique pratique à emmener tient dans la poche pour laisser le vélo 2 minutes devant un magasin ça suffit largement",
+        "rating": 5,
+        "image": "visuals/shap_waterfall_4.png"
+    }
+]
